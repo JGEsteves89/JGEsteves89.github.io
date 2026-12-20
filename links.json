@@ -1,0 +1,36 @@
+{
+  "title": "José Esteves",
+  "subtitle": "My websites and projects, all in one place.",
+  "sections": [
+    {
+      "name": "Learning",
+      "links": [
+        { "name": "Learn", "desc": "Short courses with slides, a summary and a test.", "url": "https://jgesteves89.github.io/learn-site/" },
+        { "name": "Estudo da Cris", "desc": "A study guide (in Portuguese).", "url": "https://jgesteves89.github.io/estudo-da-cris/" }
+      ]
+    },
+    {
+      "name": "Community",
+      "links": [
+        { "name": "APAEF", "desc": "Parents' association of Fão: agenda and news (in Portuguese).", "url": "https://apaefao.pt/" },
+        { "name": "Janela Cívica", "desc": "What the local council decides, spends and publishes (in Portuguese).", "url": "https://jgesteves89.github.io/janela-civica/" }
+      ]
+    },
+    {
+      "name": "Tools",
+      "links": [
+        { "name": "Fast shopping list", "desc": "A quick shopping list for the phone.", "url": "https://jgesteves89.github.io/fast-shopping-list/" },
+        { "name": "Doodle This", "desc": "Random art ideas for quick drawing practice.", "url": "https://jgesteves89.github.io/doodle-this/" }
+      ]
+    },
+    {
+      "name": "Projects",
+      "links": [
+        { "name": "Protypon", "desc": "Animation portfolio with interactive infographics.", "url": "https://jgesteves89.github.io/protypon-website/" },
+        { "name": "Elastic Nodes", "desc": "A node graph that arranges itself with springs.", "url": "https://jgesteves89.github.io/elastic-nodes/" },
+        { "name": "Game to be named", "desc": "A game idea, work in progress.", "url": "https://jgesteves89.github.io/game_to_be_named/" }
+      ]
+    }
+  ],
+  "footer": { "name": "GitHub", "url": "https://github.com/JGEsteves89" }
+}
